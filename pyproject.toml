@@ -34,3 +34,9 @@ dev = ["pytest>=7.0", "ruff>=0.1"]
 
 [tool.setuptools.packages.find]
 include = ["tufe*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+    "slow: full 5000-cycle baseline regression tests (tests/test_baselines.py)",
+]
